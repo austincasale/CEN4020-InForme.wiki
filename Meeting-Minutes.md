@@ -9,7 +9,7 @@
 * Finalized the location we will be using for future meetings (Stroizer Library meeting rooms)
     * Subject to change
 
-* Back end will be scripted using Python.
+* Back end will be coded using Python.
     * Highest priority for development is setup, picking an sdk, and implement html parsing
     * Everyone will contribute to code on the backend in some way.
     * We'll will utilize a standard api to be utilized by the Android and Web applications
