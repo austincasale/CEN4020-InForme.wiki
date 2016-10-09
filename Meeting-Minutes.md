@@ -20,6 +20,8 @@
 
 * [Initial mock-up of logo.](http://imgur.com/a/Xiomp)
 
+***
+
 ### October 5th, 2016
 * [Discussed basic outline of Android application for first iteration.](http://i.imgur.com/OZIM1Xx.png)
     * Small rectangle for URL insertion.
