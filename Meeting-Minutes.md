@@ -1,4 +1,4 @@
-### September 28th, 2016 (WIP)
+### September 28th, 2016
 * We'll be using Firebase as a database system for the project.
     * Will be utilizing Python and/sdk included
     * Everyone should learn Python and how to use Firebase
@@ -18,4 +18,14 @@
     * Alternative is Android Studios
     * Language is Java
 
-* [Initial mock-up of logo drawn up.](http://imgur.com/a/Xiomp)
+* [Initial mock-up of logo.](http://imgur.com/a/Xiomp)
+
+### October 5th, 2016
+* [Discussed basic outline of Android application for first iteration.](http://i.imgur.com/OZIM1Xx.png)
+    * Small rectangle for URL insertion.
+    * Rectangle beneath which outputs sample text pulled from database.
+* [Outlined our vision for the final Android application interface.](http://i.imgur.com/aIuHqAF.png)
+    * Subject to change as development continues.
+* Considered using user accounts to store article preferences.
+    * This would likely come near the end of the development cycle.
+* Acquired the domain for the website and a server.
