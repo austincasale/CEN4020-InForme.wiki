@@ -1,0 +1,1 @@
+Details and setup ongoing. Acquired domain name informe.fyi
