@@ -26,8 +26,16 @@
 * [Discussed basic outline of Android application for first iteration.](http://i.imgur.com/OZIM1Xx.png)
     * Small rectangle for URL insertion.
     * Rectangle beneath which outputs sample text pulled from database.
+    * Goal is to finish design and output sample text from java/json/python data
 * [Outlined our vision for the final Android application interface.](http://i.imgur.com/aIuHqAF.png)
     * Subject to change as development continues.
 * Considered using user accounts to store article preferences.
     * This would likely come near the end of the development cycle.
-* Acquired the domain for the website and a server.
+* Overall goals before we meet again include
+    * Setup LangServ
+    * Setup Firebase
+    * Setup WebServ
+    * Send dummy data between appropriate servers and apps
+    * Implement basic ui for WebServ and Android app
+    * Update wiki, add pages for the LangServ, Firebase, WebServ, and Android teams.
+    * Add a 'mentors' page for people who may have questions 
