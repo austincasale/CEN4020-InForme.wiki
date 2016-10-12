@@ -6,7 +6,9 @@ https://en.m.wikipedia.org/wiki/LAMP_(software_bundle)
 
 
 Domain: Informe.fyi
+
 IP: 168.235.69.204
+
 Port: 22
 
 Universal HTML/Webpage access:
