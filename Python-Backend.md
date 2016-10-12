@@ -17,13 +17,13 @@ Set the file flask should start from (already done)
 Start the server
 `flask run --host=0.0.0.0`
 
-#Web Crawling
+####Web Crawling
 The goal is to scrape any article and find the body of text. The program will use a URL
 and a process that finds the body of text by iterating through the divs and comparing content.
 Currently there is a singular script in place within the parsing folder.
 This script takes a URL from the guardian as input and outputs the body of text followed by the title.
 
-#Parsing the text and summarizing
+####Parsing the text and summarizing
 The text is going to be parsed sentence by sentence and word by word. Words will be assigned weights, depending on which occur the most frequently. From this, sentences will be assigned weights and those that are the heaviest at the end will be presented.
 
 
