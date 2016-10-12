@@ -18,7 +18,7 @@ Start the server
 `flask run --host=0.0.0.0`
 
 
-##What's happening
+##What's happening behind the scenes
 ####Web Crawling
 The goal is to scrape any article and find the body of text. The program will use a URL
 and a process that finds the body of text by iterating through the divs and comparing content.
