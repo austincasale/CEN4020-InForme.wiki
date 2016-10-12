@@ -1,6 +1,10 @@
 #InForme Project
 **Team:** Ernie and the Battle Toads
 
+**Meeting Location:** Strozier Library Study Rooms
+
+**Meeting Times:** 3:00PM - 5:00PM
+
 **Team Members:**
 * Ernest Besse
 * Austin Casale
