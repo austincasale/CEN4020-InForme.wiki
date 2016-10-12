@@ -12,7 +12,9 @@ IP: 168.235.69.204
 Port: 22
 
 Universal HTML/Webpage access:
+
 user: uniuser
+
 pw: $BaD*cos
 
 Website is hosted in the /var/www file.
