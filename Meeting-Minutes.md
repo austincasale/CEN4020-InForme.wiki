@@ -37,7 +37,7 @@
 
 ***
 
-### October 12th, 2016 (3:00 - 5:00, Strozier 342)
+### October 12th, 2016 (3:00 - 5:30, Strozier 342)
 * Decided we should use BeautifulSoup to search through webpages.
 * PHP, Python, or Perl will be needed for the website.
     * Python, maybe, to remain consistent with the back-end?
