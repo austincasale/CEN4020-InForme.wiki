@@ -12,3 +12,8 @@ Website is hosted in the /usr/share/nginx/html directory.
 ##Universal HTML/Webpage Access:
 * user: uniuser
 * pw: $CORE*$sign
+
+
+## LEMP stack Documentation
+* [Nginx](http://nginx.org/en/docs/)
+*
