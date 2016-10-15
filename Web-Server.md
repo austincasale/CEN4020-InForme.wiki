@@ -16,4 +16,7 @@ Website is hosted in the /usr/share/nginx/html directory.
 
 ## LEMP stack Documentation
 * [Nginx](http://nginx.org/en/docs/)
-*
+* [MySQL](http://dev.mysql.com/doc/)
+* [Python](https://docs.python.org/3/)
+* [Perl](https://www.perl.org/docs.html)
+* [PHP]()
