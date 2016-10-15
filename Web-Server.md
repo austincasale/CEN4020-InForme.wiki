@@ -19,4 +19,4 @@ Website is hosted in the /usr/share/nginx/html directory.
 * [MySQL](http://dev.mysql.com/doc/)
 * [Python](https://docs.python.org/3/)
 * [Perl](https://www.perl.org/docs.html)
-* [PHP]()
+* [PHP](http://php.net/manual/en/)
