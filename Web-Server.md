@@ -21,5 +21,5 @@ Website is hosted in the /usr/share/nginx/html directory.
 * [PHP](http://php.net/manual/en/)
 
 ##Collaborative Code Links
-https://codeshare.io/CyTnS - styles.css
-https://codeshare.io/9vQcN - index.html
+* https://codeshare.io/CyTnS - styles.css
+* https://codeshare.io/9vQcN - index.html
