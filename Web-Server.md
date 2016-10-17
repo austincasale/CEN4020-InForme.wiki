@@ -13,10 +13,13 @@ Website is hosted in the /usr/share/nginx/html directory.
 * user: uniuser
 * pw: $CORE*$sign
 
-
 ## LEMP stack Documentation
 * [Nginx](http://nginx.org/en/docs/)
 * [MySQL](http://dev.mysql.com/doc/)
 * [Python](https://docs.python.org/3/)
 * [Perl](https://www.perl.org/docs.html)
 * [PHP](http://php.net/manual/en/)
+
+##Collaborative Code Links
+https://codeshare.io/CyTnS - styles.css
+https://codeshare.io/9vQcN - index.html
