@@ -5,7 +5,7 @@ This is where all the parsing of news articles will take place.
 The backend server receives API requests, with a url parameter.
 It then fetches the news article at the given url, and returns a summarized version.
 
-Server address: 104.236.202.255
+Server address: 162.243.88.222
 
 Backend is located under `/informe/backend`
 
