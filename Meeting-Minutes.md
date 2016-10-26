@@ -15,6 +15,14 @@
     * Language is Java
 * [Initial mock-up of logo.](http://imgur.com/a/Xiomp)
 
+Members Present:
+* Austin
+* Davis
+* Dexter
+* Ernie
+* Miguel
+* Moises
+
 ***
 
 ### October 5th, 2016 (3:00 - 5:00, Strozier 342)
@@ -35,6 +43,13 @@
     * Update wiki, add pages for the LangServ, Firebase, WebServ, and Android teams.
     * Add a 'mentors' page for people who may have questions
 
+Members Present:
+* Austin
+* Davis
+* Dexter
+* Ernie
+* Miguel
+
 ***
 
 ### October 12th, 2016 (3:00 - 5:30, Strozier 342)
@@ -53,3 +68,36 @@
     * Allowing JavaScript to run on the webserver.
     * Figuring out how to set up the Firebase JavaScript script.
     * CSS and other formatting?
+
+Members Present:
+* Austin
+* Davis
+* Dexter
+* Ernie
+* Moises
+
+***
+
+### October 19th, 2016 (3:00 - 5:00 Dirac)
+* Austin wrote the tests for the Python backend.
+* Dexter, Ernie, and Davis discussed the UI for the Android and Website applications further. Talked about color designs and tile styles for displaying summaries.
+
+Members Present:
+* Austin
+* Davis
+* Dexter
+* Ernie
+
+***
+
+### October 26th, 2016 (3:30 - 4:30 Strozier 342)
+* Learn Ajax to send URL to Python backend from Website.
+* HTTPPost
+* Continue working on CSS and Android app.
+* Meeting on Saturday (maybe?)
+
+Members Present:
+* Austin
+* Davis
+* Dexter
+* Ernie
