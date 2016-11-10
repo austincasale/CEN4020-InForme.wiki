@@ -26,6 +26,6 @@ Currently there is a singular script in place within the parsing folder.
 This script takes a URL from the guardian as input and outputs the body of text followed by the title.
 
 ####Parsing the text and summarizing
-The text is going to be parsed sentence by sentence and word by word. Words will be assigned weights, depending on which occur the most frequently. From this, sentences will be assigned weights and those that are the heaviest at the end will be presented.
+The text is going to be parsed sentence by sentence and word by word. Words will be assigned weights, depending on which occur the most frequently. From this, sentences will be assigned weights and those that are the heaviest at the end will be presented. The sentences will be presented in order from heaviest to lightest. All having normalized weights below .8 and above .1.
 
 
