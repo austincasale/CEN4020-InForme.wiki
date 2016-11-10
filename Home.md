@@ -17,3 +17,4 @@
 We will be using [Firebase](https://console.firebase.google.com/project/cen4020informe/overview) to create a simple database and authentication service.
 
 **Languages Used:** HTML, CSS, Python, Java, JavaScript
+**Python Packages: nltk, beautifulsoup4, requests, flask
