@@ -1,22 +1,7 @@
 # Python Backend
-## Language Server
 
-This is where all the parsing of news articles will take place.
-The backend server receives API requests, with a url parameter.
-It then fetches the news article at the given url, and returns a summarized version.
-
-Server address: 162.243.88.222
-
-Backend is located under `/informe/backend`
-
-
-### Starting the server
-Set the file flask should start from (already done)
-`export FLASK_APP=/api/server.py`
-
-Start the server
-`flask run --host=0.0.0.0`
-
+There was originally a separate language server but it is being consolidated to make
+the process easier and more efficient.
 
 ##What's happening behind the scenes
 ####Web Crawling
