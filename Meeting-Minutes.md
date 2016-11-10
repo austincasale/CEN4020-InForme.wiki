@@ -102,10 +102,12 @@ Members Present:
 * Dexter
 * Ernie
 
-### October 2nd, 2016 (3:30 - 4:00 Dirac)
+***
+
+### November 2nd, 2016 (3:30 - 4:00 Dirac)
 * Additional discussion regarding Ajax and post/get for website
 * Discussion regarding interface
-* NOTE: Almost all members of the team have been busy with their respective class projects and responsibilities, project development slowed as a result./
+* NOTE: Almost all members of the team have been busy with their respective class projects and responsibilities, project development slowed as a result.
 
 Members Present:
 * Austin
@@ -113,7 +115,9 @@ Members Present:
 * Dexter
 * Ernie
 
-### October 9th, 2016 (3:30 - #:## Dirac)
+***
+
+### November 9th, 2016 (3:30 - 5:30 Dirac)
 * implementation of Ajax and post/get for website
 * Summary coding finished with 'dummy data'
 * Reinstall of Apache 2 to resolve 405 errors with get/post between servers
