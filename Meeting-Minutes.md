@@ -138,3 +138,8 @@ Members Present:
     * Social media module (sharing of summarized articles)
 * Connect python file to Firebase??
     * Organize the data into respectable groupings (URL, Date, Author, Article reference ID, title, etc)
+
+Members Present:
+* Davis
+* Dexter
+* Ernie
