@@ -128,3 +128,13 @@ Members Present:
 * Davis
 * Dexter
 * Ernie
+
+***
+
+### November 17th, 2016 (2:00 - 3:30 Dirac)
+* Preparing for final release.
+* Need to polish the site design:
+    * Footer (About, Contact - include these in the footer?)
+    * Social media module (sharing of summarized articles)
+* Connect python file to Firebase??
+    * Organize the data into respectable groupings (URL, Date, Author, Article reference ID, title, etc)
