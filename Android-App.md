@@ -14,6 +14,10 @@ The android app has to be able to send requests to the back end server or pull f
 
 [This is the current layout we have decided on.](http://i.imgur.com/aIuHqAF.png)
 
+### Final (?) Layout
+
+![](http://puu.sh/syBhe/927f86eba5.png)
+
 
 #CHANGES: 11/20 - 9 days left until project due.
 
