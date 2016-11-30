@@ -143,3 +143,19 @@ Members Present:
 * Davis
 * Dexter
 * Ernie
+
+***
+
+### November 30th, 2016 (3:30 - 4:30 Dirac)
+* Finalize the project for release.
+* Complete the goals of Milestone 5, including usage instructions.
+* Make final revisions to the index.html file.
+    * Change the footer so it is more condensed.
+    * Create social media pages (Facebook, Twitter, Subreddit) to include as links in the footer.
+
+Members Present:
+* Austin
+* Davis
+* Dexter
+* Ernie
+* Moises
