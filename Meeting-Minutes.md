@@ -158,4 +158,3 @@ Members Present:
 * Davis
 * Dexter
 * Ernie
-* Moises
